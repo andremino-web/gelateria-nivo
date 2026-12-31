@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NIVO — Gelateria artigianale</title>
+  <meta name="description" content="NIVO è una gelateria artigianale: pochi gusti, fatti ogni mattina con latte fresco e frutta di stagione. Niente scorciatoie.">
+  <meta name="theme-color" content="#f6f1e9">
+  <meta property="og:title" content="NIVO — Gelateria artigianale">
+  <meta property="og:description" content="Pochi gusti. Zero scorciatoie. Gelato fatto ogni mattina, come si deve.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Salta al contenuto</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="NIVO, torna su">nivo<span class="logo-dot" aria-hidden="true"></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu">
+        <span class="menu-bar" aria-hidden="true"></span>
+        <span class="menu-bar" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Principale">
+        <a href="#gusti">Gusti</a>
+        <a href="#storia">Storia</a>
+        <a href="#trovaci">Trovaci</a>
+        <a class="nav-cta" href="#trovaci">Vieni a trovarci</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Gelateria artigianale</p>
+        <h1 id="hero-title" class="reveal">Pochi gusti.<br><em>Zero scorciatoie.</em></h1>
+        <p class="lead reveal">Facciamo gelato ogni mattina con latte fresco, frutta di stagione e niente aria finta. Il resto è superfluo.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-dark" href="#gusti">Scopri i gusti</a>
+          <a class="btn btn-ghost" href="#trovaci">Dove siamo <span aria-hidden="true">→</span></a>
+        </div>
+        <dl class="hero-stats reveal">
+          <div>
+            <dt>Gusti del giorno</dt>
+            <dd>12</dd>
+          </div>
+          <div>
+            <dt>Fatto in casa</dt>
+            <dd>100%</dd>
+          </div>
+          <div>
+            <dt>Aromi artificiali</dt>
+            <dd>0</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="blob"></div>
+        <span class="chip chip-a">Pistacchio</span>
+        <span class="chip chip-b">Fragola</span>
+        <span class="chip chip-c">Fior di latte</span>
+        <div class="stamp">
+          <svg viewBox="0 0 120 120" role="presentation">
+            <defs>
+              <path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
+            </defs>
+            <text>
+              <textPath href="#circlePath" startOffset="0">GELATO ARTIGIANALE • FATTO A MANO • OGNI GIORNO • </textPath>
+            </text>
+          </svg>
+          <span class="stamp-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="gusti" aria-labelledby="gusti-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Il banco</p>
+        <h2 id="gusti-title">I gusti di oggi</h2>
+        <p class="section-note">La selezione cambia con le stagioni. Questi sono i nostri classici.</p>
+      </div>
+
+      <ul class="flavors">
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#9bb06a" aria-hidden="true"></span>
+          <div>
+            <h3>Pistacchio di Bronte</h3>
+            <p>Tostato a pietra, salato al punto giusto.</p>
+          </div>
+          <span class="tag">Latte</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#f2e6cf" aria-hidden="true"></span>
+          <div>
+            <h3>Fior di Latte</h3>
+            <p>Solo latte, panna e zucchero. Nient'altro.</p>
+          </div>
+          <span class="tag">Latte</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#4a2c22" aria-hidden="true"></span>
+          <div>
+            <h3>Cioccolato 70%</h3>
+            <p>Fondente, intenso, senza veline.</p>
+          </div>
+          <span class="tag">Vegano</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#f4d65a" aria-hidden="true"></span>
+          <div>
+            <h3>Limone di Sorrento</h3>
+            <p>Acido e fresco, come una granita.</p>
+          </div>
+          <span class="tag">Vegano</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#b98a63" aria-hidden="true"></span>
+          <div>
+            <h3>Nocciola Piemonte IGP</h3>
+            <p>Pasta di nocciole tostate, nessun aroma.</p>
+          </div>
+          <span class="tag">Latte</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#e2675c" aria-hidden="true"></span>
+          <div>
+            <h3>Fragola</h3>
+            <p>Solo frutta di stagione e un filo di zucchero.</p>
+          </div>
+          <span class="tag">Vegano</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#7a5a44" aria-hidden="true"></span>
+          <div>
+            <h3>Caffè</h3>
+            <p>Espresso in infusione a freddo.</p>
+          </div>
+          <span class="tag">Latte</span>
+        </li>
+        <li class="flavor reveal">
+          <span class="flavor-dot" style="--dot:#8fc7b1" aria-hidden="true"></span>
+          <div>
+            <h3>Menta e cioccolato</h3>
+            <p>Menta vera, scaglie di fondente.</p>
+          </div>
+          <span class="tag">Latte</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="manifesto" id="storia" aria-labelledby="storia-title">
+      <div class="wrap manifesto-inner">
+        <div class="manifesto-head reveal">
+          <p class="eyebrow">Il nostro modo di fare</p>
+          <h2 id="storia-title">Come dovrebbe<br>essere il gelato.</h2>
+        </div>
+        <div class="manifesto-body">
+          <p class="manifesto-lead reveal">Apriamo di mattina presto e accendiamo il laboratorio. La frutta arriva dal mercato, il latte dai produttori qui intorno. Il resto lo fa il tempo: pastorizzazione lenta, maturazione in cella, pochi gradi sotto zero.</p>
+          <ol class="principles">
+            <li class="reveal">
+              <span class="num">01</span>
+              <div>
+                <h3>Latte fresco del giorno</h3>
+                <p>Da stalle del territorio, lavorato entro sera.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="num">02</span>
+              <div>
+                <h3>Frutta di stagione</h3>
+                <p>Comprata al mercato, mai surgelata per comodità.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="num">03</span>
+              <div>
+                <h3>Nessun preparato industriale</h3>
+                <p>Basi, paste e coloranti: li lasciamo agli altri.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="trovaci" aria-labelledby="trovaci-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Dove siamo</p>
+        <h2 id="trovaci-title">Passa a trovarci</h2>
+        <p class="section-note">Ci trovi a due passi dal centro. Coppetta o cono, decidete voi.</p>
+      </div>
+
+      <div class="visit">
+        <div class="visit-card reveal">
+          <h3>Orari</h3>
+          <dl class="hours">
+            <div><dt>Lunedì</dt><dd>Chiuso</dd></div>
+            <div><dt>Martedì – Giovedì</dt><dd>13:00 – 22:00</dd></div>
+            <div><dt>Venerdì – Sabato</dt><dd>13:00 – 23:30</dd></div>
+            <div><dt>Domenica</dt><dd>12:00 – 22:00</dd></div>
+          </dl>
+        </div>
+        <div class="visit-card visit-dark reveal">
+          <h3>Indirizzo e contatti</h3>
+          <address>
+            Via dei Fiori 14<br>
+            20121 Milano
+          </address>
+          <p class="visit-links">
+            <a href="tel:+390200000000">+39 02 0000 0000</a><br>
+            <a href="mailto:ciao@nivogelato.it">ciao@nivogelato.it</a>
+          </p>
+          <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=Via+dei+Fiori+14+Milano" target="_blank" rel="noopener">Apri in Maps <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">nivo</p>
+      <div class="footer-meta">
+        <p>Gelateria artigianale — Milano</p>
+        <p>© <span id="year">2026</span> NIVO. Tutti i gusti riservati.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
